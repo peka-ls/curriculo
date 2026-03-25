@@ -1,0 +1,147 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.cabecalho {
+    background-color: oklch(70.8% 0 0);
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 15px;
+}
+
+.cabecalho img {
+    min-width: 300px;
+    max-width: 500px;
+    min-height: 150px;
+    max-height: 250px;
+    border-radius: 200px;
+}
+
+body {
+    background-color: oklch(97% 0 0);
+}
+
+.foldintro {
+    padding: 15px;
+    font-size: 20px;
+    cursor: pointer;
+    text-align: left;
+    border-radius: 10px;
+}
+
+
+.intro {
+    display: none;
+}
+
+.mostrarintro {
+    display: block;
+}
+
+
+.intro p{
+    font-size: 20px;
+}
+
+.card-sobre{
+    width: 60%;
+    margin: 30px auto;
+    border-radius: 10px;
+    box-shadow: 2px 2px 7px black;
+    overflow: hidden;
+    padding: 15px;
+    background-color: oklch(86.9% 0.005 56.366);
+}
+
+
+
+.foldintro {
+    display: flex;
+    justify-content: space-between;
+}
+
+.cardqualidades{
+    width: 60%;
+    margin: 30px auto;
+    border-radius: 10px;
+    box-shadow: 2px 2px 7px black;
+    overflow: hidden;
+    padding: 15px;
+    background-color: oklch(86.9% 0.005 56.366);
+}
+
+.foldqualidades {
+    padding: 15px;
+    font-size: 20px;
+    cursor: pointer;
+    text-align: left;
+    border-radius: 10px;
+}
+
+.qualidades {
+    display: none;
+}
+
+.mostrarqualidades {
+    display: block;
+}
+
+.qualidades ul li {
+    list-style: none;
+    font-size: 20px;
+}
+
+.foldqualidades {
+    display: flex;
+    justify-content: space-between;
+}
+
+.cardhabilidades{
+    width: 60%;
+    margin: 30px auto;
+    border-radius: 20px;
+    box-shadow: 2px 2px 7px black;
+    overflow: hidden;
+    padding: 15px;
+    background-color: oklch(86.9% 0.005 56.366);
+}
+
+.foldhabilidades {
+    padding: 15px;
+    font-size: 20px;
+    cursor: pointer;
+    text-align: left;
+    border-radius: 10px;
+}
+
+.habilidades {
+    display: none;
+}
+
+.mostrarhabilidades {
+    display: block;
+}
+
+.habilidades ul li {
+    list-style: none;
+    font-size: 20px;
+}
+
+.foldhabilidades {
+    display: flex;
+    justify-content: space-between;
+}
+
+.girarseta div  {
+    animation-name: animar1;
+    animation-duration: 0.75s;
+    animation-fill-mode: forwards;
+   
+}
+
+@keyframes animar1 {
+    100% {transform: rotate(180deg);}
+}
+

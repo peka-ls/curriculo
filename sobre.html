@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre mim</title>
+    <link rel="stylesheet" href="style.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <header>
+        <div class="cabecalho">
+            <img src="perfil.png" alt="perfil-sobre">
+            <h1> Rafael Alves</h1>
+            <h3> Programador Junior</h3>
+        </div>    
+        
+    </header>
+    <section class="acordeao">
+    <div class="card-sobre">
+        <div class="foldintro"> Sobre
+            <div class="icone-seta"> <i class="fa-solid fa-angle-down"></i> </div>
+        </div>
+        <div class="intro">   
+            <h1> Sobre mim</h1>
+            <p> Meu nome é Rafael Alves, eu tenho 17 anos, moro em Nova Londrina - PR,
+                gosto de tecnologia e informática. <br>
+                Não possuo experiência na área até o momento e busco expandir meu conhecimento. 
+            </p>
+        </div>
+    </div>
+    <div class="cardqualidades">
+        <div class="foldqualidades"> Minhas qualidades
+            <div class="icone-seta"> <i class="fa-solid fa-angle-down"></i> </div>
+        </div>
+        <div class="qualidades">
+            <h1>  Qualidades</h1>
+            <ul>
+                <li>Proativo</li>
+                <li>Sempre quero aprender</li>
+                <li>Trabalho bem em equipe</li>
+                <li>Sociável</li>
+            </ul>
+            
+        </div>
+    </div> 
+    <div class="cardhabilidades">
+    <div class="foldhabilidades"> Minhas habilidades
+        <div class="icone-seta"> <i class="fa-solid fa-angle-down"></i> </div>
+    </div>   
+        <div class="habilidades">
+            <h1>Habilidades </h1>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Inglês</li>
+                <li>Manutenção de hardware</li>
+            </ul>             
+        </div>
+        </div>
+    </div>   
+    </section>
+
+    <footer>
+
+    </footer>
+
+
+</body>
+
+<script>
+    var fold1 = document.querySelector ('.foldintro')
+    var folded1 = document.querySelector ('.intro')
+    fold1.addEventListener ('click', function() {
+        folded1.classList.toggle ('mostrarintro')
+    });
+
+</script>
+<script>
+     var fold2 = document.querySelector ('.foldqualidades')
+    var folded2 = document.querySelector ('.qualidades')
+    fold2.addEventListener ('click', function() {
+        folded2.classList.toggle ('mostrarqualidades')
+    });
+</script>
+
+<script>
+     var fold3 = document.querySelector ('.foldhabilidades')
+    var folded3 = document.querySelector ('.habilidades')
+    fold3.addEventListener ('click', function() {
+        folded3.classList.toggle ('mostrarhabilidades')
+    });
+
+    var seta1 = document.querySelector ('.foldintro')
+    seta1.addEventListener ('click', function() {
+        seta1.classList.toggle ('girarseta')
+    })
+
+    var seta2 = document.querySelector ('.foldqualidades')
+    seta2.addEventListener ('click', function() {
+        seta2.classList.toggle ('girarseta')
+    })
+
+    var seta3 = document.querySelector ('.foldhabilidades')
+    seta3.addEventListener ('click', function() {
+        seta3.classList.toggle ('girarseta')
+    })
+</script>
+</html>
